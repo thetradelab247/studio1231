@@ -1,0 +1,8 @@
+{
+  "name": "Kroma Studio",
+  "description": "Minimalist darkroom AI mask and prompt image editor with pixel-exact compositing, before/after comparison, and high-resolution export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
